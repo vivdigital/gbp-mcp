@@ -6,7 +6,7 @@ The server speaks MCP over stdio. The included Docker image wraps that stdio ser
 
 Built with Grok.
 
-This project started from [narkov/gbp-mcp-server](https://github.com/narkov/gbp-mcp-server) and has been substantially extended (location editing, performance reads, media uploads, and safer post CTA handling).
+This project started from [narkov/gbp-mcp-server](https://github.com/narkov/gbp-mcp-server) and has been substantially extended (location editing, performance reads, media uploads, and safer post CTA handling). Files carried over from that project and since modified are `src/tools/accounts.ts`, `src/tools/media.ts`, `src/tools/posts.ts` and `src/tools/reviews.ts`; narkov's MIT notice is kept in `LICENSE`.
 
 ## Tools
 
