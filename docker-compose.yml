@@ -1,0 +1,19 @@
+services:
+  gbp-mcp:
+    container_name: gbp-mcp
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: gbp-mcp:local
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET}
+      GOOGLE_REDIRECT_URI: ${GOOGLE_REDIRECT_URI:-http://localhost:3456/callback}
+    volumes:
+      - ./credentials:/app/credentials
+      - .env:/app/.env:ro
+    ports:
+      - "8765:8000"
